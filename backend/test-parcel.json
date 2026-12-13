@@ -1,0 +1,9 @@
+{
+  "user_id": 1,
+  "title": "Test Wasteland Plot",
+  "location_name": "Ghaziabad",
+  "boundary": {
+    "type": "Polygon",
+    "coordinates": [[[77.40, 28.70], [77.41, 28.70], [77.41, 28.71], [77.40, 28.71], [77.40, 28.70]]]
+  }
+}
